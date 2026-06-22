@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minto Business Writing"
+  short_description: "Apply Minto logic to clear business writing"
+  default_prompt: "Use $minto-business-writing to restructure this business message for clarity and executive readability."
